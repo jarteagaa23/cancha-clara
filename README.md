@@ -49,3 +49,5 @@ La estimación se diseñó para revisión humana. La ropa similar, la distancia,
 ## Captura de la demostración
 
 [Visor con el clip 02 cargado y salto a 2.72 s](evidence/visor.jpg). La vista utiliza el MP4 original enlazado por Roboflow y los registros del modelo incluidos en este repositorio.
+
+El [guion de exposición](EXPOSICION.md) reparte los 15 minutos entre ambos integrantes. La [prueba de ejecución local](evidence/ejecucion_cpu.json) procesó los 500 cuadros del clip 02 en una corrida de CPU Apple M2 con mosaicos. El tiempo de reloj incluye la carga de modelos y no caracteriza otros equipos.
