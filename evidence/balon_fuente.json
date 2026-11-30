@@ -1,0 +1,9 @@
+{
+  "workspace": "roboflow-jvuqo",
+  "project": "football-ball-detection-rejhg",
+  "version": 1,
+  "classes": [
+    "ball"
+  ],
+  "license": "CC BY 4.0"
+}

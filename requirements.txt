@@ -1,0 +1,5 @@
+ultralytics==8.4.162
+lap
+transformers==4.57.6
+scikit-learn
+gdown

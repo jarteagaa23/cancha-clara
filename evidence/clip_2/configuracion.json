@@ -1,0 +1,51 @@
+{
+  "config": {
+    "imgsz": 960,
+    "person_conf": 0.25,
+    "ball_conf": 0.15,
+    "team_min": 0.65,
+    "team_every": 8,
+    "max_seconds": 20,
+    "possession_seconds": 0.12,
+    "foot_radius": 0.45,
+    "ambiguity_margin": 0.12,
+    "max_ball_gap": 0.2,
+    "ball_jump": 0.15,
+    "tile_ball": true,
+    "seed": 42
+  },
+  "teams": {
+    "1": "E1 blanco",
+    "2": "E2 azul oscuro"
+  },
+  "video": "entrada_20s.mp4",
+  "fps": 25.0,
+  "frames": 500,
+  "person_weights": "personas_best.pt",
+  "ball_weights": "balon_best.pt",
+  "encoder": "google/siglip-base-patch16-224",
+  "tracker": "BoT-SORT con compensacion de camara",
+  "uniform_classes": {
+    "1": [
+      "player",
+      1
+    ],
+    "2": [
+      "player",
+      2
+    ],
+    "3": [
+      "referee",
+      0
+    ],
+    "4": [
+      "goalkeeper",
+      1
+    ],
+    "5": [
+      "goalkeeper",
+      2
+    ]
+  },
+  "note": "Posesi\u00f3n heur\u00edstica 2D. No son m\u00e9tricas de precisi\u00f3n ni posesi\u00f3n oficial."
+}

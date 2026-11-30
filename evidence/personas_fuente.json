@@ -1,0 +1,12 @@
+{
+  "workspace": "roboflow-jvuqo",
+  "project": "football-players-detection-3zvbc",
+  "version": 20,
+  "classes": [
+    "ball",
+    "goalkeeper",
+    "player",
+    "referee"
+  ],
+  "license": "CC BY 4.0"
+}

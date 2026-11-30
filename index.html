@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cancha Clara · Revisión de jugadas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wordmark"><span>CANCHA</span> CLARA</div><span class="edition">EQUIPO CHOCH / IN1042</span></header>
+<main>
+<section class="intro"><p class="eyebrow">ANÁLISIS DESPUÉS DEL PARTIDO</p><h1>Revisión de jugadas</h1><p>Abre un video con sus registros de visión. Usa las marcas de posesión estimada para volver a la jugada y comprobarla.</p></section>
+<div class="layout">
+<section>
+<div class="control"><label for="clip">Registro de ejemplo</label><select id="clip"><option value="clip_2">02 · Blanco / azul oscuro</option><option value="clip_1">01 · Blanco / rojo</option></select><button id="local-demo" type="button">Abrir MP4 de ejemplo</button></div>
+<div class="stage"><video id="video" controls playsinline preload="metadata"></video><canvas id="overlay" hidden></canvas><div id="cover"><strong>Carga el MP4 correspondiente</strong><p>El archivo se abre en este navegador.</p></div></div>
+<div class="control files"><label>Video MP4<input id="video-file" type="file" accept="video/*,.mp4"></label><label class="check"><input type="checkbox" id="annotations" checked> Mostrar marcas del modelo</label></div>
+<div class="legend"><span class="team1">Equipo 1</span><span class="team2">Equipo 2</span><span class="ball">Balón y árbitro</span><span class="owner">Poseedor estimado</span></div>
+<details><summary>Abrir un análisis propio</summary><p>Carga los dos CSV generados por <code>analizar.py</code> y selecciona el video analizado.</p><div class="control files"><label>Posesión<input id="pos-file" type="file" accept=".csv"></label><label>Personas<input id="people-file" type="file" accept=".csv"></label><button id="use-custom" type="button">Abrir registros</button></div></details>
+<p id="status" role="status"></p>
+</section>
+<aside>
+<p class="eyebrow">ÍNDICE DE VIDEO</p><h2>Tramos sugeridos</h2>
+<p class="subtle">Saltos de revisión según el modelo. Confirma el control del balón en el video.</p>
+<div class="control"><label for="filter">Mostrar</label><select id="filter"><option value="all">Todos los tramos</option><option value="1">Equipo 1</option><option value="2">Equipo 2</option><option value="0">Sin equipo asignado</option></select></div>
+<div id="segments" aria-label="Tramos seleccionables"></div>
+<button id="download" type="button">Descargar índice CSV</button>
+</aside>
+</div>
+</main><footer>CANCHA CLARA · Revisión asistida de clips · equipo-choch</footer>
+<script src="app.js" defer></script>
+</body></html>

@@ -1,0 +1,8 @@
+{
+  "person_weights_load": true,
+  "ball_weights_load": true,
+  "inference_finite": true,
+  "tracker_empty_frames": true,
+  "video_write_read": true,
+  "real_video_evaluated": false
+}
